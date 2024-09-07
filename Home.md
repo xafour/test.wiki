@@ -1,7 +1,7 @@
 Welcome to the test wiki!
 s
 e
-[abcd](www.google.com)
+[abcd](https://www.google.com)
 gw
 rw
 rwe
